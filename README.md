@@ -1,8 +1,9 @@
 # Demo-work
-This is demo for git &amp; GitHub class
+
+This is demo for git and GitHub class
+
 # Teacher 
-Shradha Mam
+Shradha mam
 
 # Student 
-Shivhar Gaikwad 
-This is demo for git and GitHub class
+Shivhar Gaikwad
